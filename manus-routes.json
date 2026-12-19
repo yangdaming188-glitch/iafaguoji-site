@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "首頁 - 国际反欺权益保护" },
+    { "path": "/about", "title": "關於我們 - 国际反欺权益保护" },
+    { "path": "/team", "title": "專業團隊 - 国际反欺权益保护" },
+    { "path": "/partners", "title": "合夥機構 - 国际反欺权益保护" },
+    { "path": "/success-cases", "title": "成功案例與防範追回 - 国际反欺权益保护" },
+    { "path": "/legal-consultation", "title": "法律咨詢 - 国际反欺权益保护" }
+  ]
+}
